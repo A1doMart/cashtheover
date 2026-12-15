@@ -276,9 +276,9 @@ body{padding:14px}
 <div class="wrap">
 
 <div class="hdr">
-  <div class="brand">EDGE<em>OS</em><sub id="brand-sub">v10+ML+RL | 2026-12-14</sub></div>
+  <div class="brand">EDGE<em>OS</em><sub id="brand-sub">v10+ML+RL | 2026-12-15</sub></div>
   <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-    <div class="live-pill"><span class="ldot"></span><span id="pill-text">0 GAMES · DEC 14</span></div>
+    <div class="live-pill"><span class="ldot"></span><span id="pill-text">0 GAMES · DEC 15</span></div>
     <button onclick="fetchTodaySlate()" style="font-family:var(--mono);font-size:9px;padding:4px 10px;background:var(--c2);border:1px solid var(--b1);border-radius:999px;color:var(--t3);cursor:pointer" id="refresh-btn">⟳ REFRESH</button>
   </div>
 </div>
@@ -390,7 +390,7 @@ body{padding:14px}
 <div class="sumline" id="sumline">Loading...</div>
 <div id="cards"></div>
 
-<div class="footer" id="footer-text">EdgeOS v10+ML+RL | <span id="footer-date">DEC 14 2026</span> | Totals: Seeded NB MC | ML: Logit win prob | RL: Margin simulation | Research only — not validated</div>
+<div class="footer" id="footer-text">EdgeOS v10+ML+RL | <span id="footer-date">DEC 15 2026</span> | Totals: Seeded NB MC | ML: Logit win prob | RL: Margin simulation | Research only — not validated</div>
 
 </div><!-- /wrap -->
 <script>
@@ -1296,16 +1296,8 @@ function projectNFLGame(raw){
 // NBA SLATE — April 19 2026
 // ════════════════════════════════════════════════════════════
 const NBA_RAW_GAMES = [
-  {home:'Detroit Pistons',away:'Brooklyn Nets',home_offrtg:117.1,away_offrtg:109.8,home_defrtg:109.6,away_defrtg:120.6,home_pace:98.9,away_pace:97.3,rest_home:1,rest_away:1,total:211.5,total_open:211.5,total_over_odds:-115,total_under_odds:-105,spread:null,spread_open:null,spread_home:-110,spread_away:-110,ml_home:-320,ml_away:250,note:'Auto-fetched 2026-12-14. Ratings: 2025-26 season. Odds: The Odds API.'},
-  {home:'Charlotte Hornets',away:'Toronto Raptors',home_offrtg:113.6,away_offrtg:114.2,home_defrtg:118.2,away_defrtg:113.3,home_pace:99.4,away_pace:97.6,rest_home:1,rest_away:1,total:210.5,total_open:210.5,total_over_odds:-110,total_under_odds:-110,spread:1.5,spread_open:1.5,spread_home:-112,spread_away:-108,ml_home:102,ml_away:-121,note:'Auto-fetched 2026-12-14. Ratings: 2025-26 season. Odds: The Odds API.'},
-  {home:'Orlando Magic',away:'Philadelphia 76ers',home_offrtg:114.6,away_offrtg:113.8,home_defrtg:110.8,away_defrtg:116.3,home_pace:96.4,away_pace:96.1,rest_home:1,rest_away:1,total:210.5,total_open:210.5,total_over_odds:-110,total_under_odds:-110,spread:2.5,spread_open:2.5,spread_home:-114,spread_away:-106,ml_home:114,ml_away:-135,note:'Auto-fetched 2026-12-14. Ratings: 2025-26 season. Odds: The Odds API.'},
-  {home:'Boston Celtics',away:'Washington Wizards',home_offrtg:120.5,away_offrtg:110.4,home_defrtg:112.6,away_defrtg:121.3,home_pace:97.8,away_pace:98.7,rest_home:1,rest_away:1,total:212.5,total_open:212.5,total_over_odds:-110,total_under_odds:-110,spread:-11.5,spread_open:-11.5,spread_home:-103,spread_away:-117,ml_home:-499,ml_away:382,note:'Auto-fetched 2026-12-14. Ratings: 2025-26 season. Odds: The Odds API.'},
-  {home:'Chicago Bulls',away:'Miami Heat',home_offrtg:114.9,away_offrtg:118.6,home_defrtg:116.4,away_defrtg:113.0,home_pace:98.1,away_pace:97.4,rest_home:1,rest_away:1,total:235.5,total_open:235.5,total_over_odds:-110,total_under_odds:-110,spread:8.5,spread_open:8.5,spread_home:-117,spread_away:-103,ml_home:242,ml_away:-298,note:'Auto-fetched 2026-12-14. Ratings: 2025-26 season. Odds: The Odds API.'},
-  {home:'Dallas Mavericks',away:'Milwaukee Bucks',home_offrtg:118.8,away_offrtg:116.8,home_defrtg:116.2,away_defrtg:115.2,home_pace:97.6,away_pace:98.6,rest_home:1,rest_away:1,total:230.5,total_open:230.5,total_over_odds:-115,total_under_odds:-105,spread:-7.5,spread_open:-7.5,spread_home:-105,spread_away:-115,ml_home:-270,ml_away:221,note:'Auto-fetched 2026-12-14. Ratings: 2025-26 season. Odds: The Odds API.'},
-  {home:'Memphis Grizzlies',away:'Golden State Warriors',home_offrtg:115.8,away_offrtg:116.4,home_defrtg:115.2,away_defrtg:114.9,home_pace:98.8,away_pace:99.6,rest_home:1,rest_away:1,total:223.5,total_open:223.5,total_over_odds:-108,total_under_odds:-112,spread:1.5,spread_open:1.5,spread_home:-110,spread_away:-110,ml_home:101,ml_away:-119,note:'Auto-fetched 2026-12-14. Ratings: 2025-26 season. Odds: The Odds API.'},
-  {home:'Houston Rockets',away:'New York Knicks',home_offrtg:114.8,away_offrtg:117.4,home_defrtg:113.4,away_defrtg:112.7,home_pace:97.8,away_pace:96.8,rest_home:1,rest_away:1,total:212.5,total_open:212.5,total_over_odds:-110,total_under_odds:-110,spread:-3.5,spread_open:-3.5,spread_home:-115,spread_away:-105,ml_home:-163,ml_away:137,note:'Auto-fetched 2026-12-14. Ratings: 2025-26 season. Odds: The Odds API.'},
-  {home:'Phoenix Suns',away:'Atlanta Hawks',home_offrtg:115.6,away_offrtg:118.4,home_defrtg:117.4,away_defrtg:117.8,home_pace:99.1,away_pace:100.2,rest_home:1,rest_away:1,total:222.5,total_open:222.5,total_over_odds:-114,total_under_odds:-106,spread:-2.5,spread_open:-2.5,spread_home:-110,spread_away:-110,ml_home:-134,ml_away:113,note:'Auto-fetched 2026-12-14. Ratings: 2025-26 season. Odds: The Odds API.'},
-  {home:'Los Angeles Lakers',away:'New Orleans Pelicans',home_offrtg:117.6,away_offrtg:113.2,home_defrtg:114.8,away_defrtg:116.4,home_pace:98.2,away_pace:97.2,rest_home:1,rest_away:1,total:228.5,total_open:228.5,total_over_odds:-110,total_under_odds:-110,spread:-6.5,spread_open:-6.5,spread_home:-110,spread_away:-110,ml_home:-253,ml_away:208,note:'Auto-fetched 2026-12-14. Ratings: 2025-26 season. Odds: The Odds API.'}
+  {home:'Cleveland Cavaliers',away:'San Antonio Spurs',home_offrtg:117.8,away_offrtg:119.4,home_defrtg:109.4,away_defrtg:111.5,home_pace:95.2,away_pace:99.8,rest_home:1,rest_away:1,total:225.5,total_open:225.5,total_over_odds:-110,total_under_odds:-110,spread:4.5,spread_open:4.5,spread_home:-105,spread_away:-115,ml_home:162,ml_away:-194,note:'Auto-fetched 2026-12-15. Ratings: 2025-26 season. Odds: The Odds API.'},
+  {home:'Portland Trail Blazers',away:'Denver Nuggets',home_offrtg:111.4,away_offrtg:119.8,home_defrtg:116.6,away_defrtg:114.2,home_pace:100.1,away_pace:98.4,rest_home:1,rest_away:1,total:231.5,total_open:231.5,total_over_odds:-115,total_under_odds:-105,spread:1.5,spread_open:1.5,spread_home:-108,spread_away:-112,ml_home:102,ml_away:-121,note:'Auto-fetched 2026-12-15. Ratings: 2025-26 season. Odds: The Odds API.'}
 ];
 let NBA_CURRENT_SLATE = NBA_RAW_GAMES;
 
@@ -1313,9 +1305,8 @@ let NBA_CURRENT_SLATE = NBA_RAW_GAMES;
 // NFL SLATE — Empty
 // ════════════════════════════════════════════════════════════
 const NFL_RAW_GAMES = [
-  {home:'Green Bay Packers',away:'Buffalo Bills',home_off_epa:0.071,away_off_epa:0.175,home_def_epa:-0.072,away_def_epa:-0.041,rest_home:7,rest_away:7,total:77.5,total_open:77.5,total_over_odds:1000,total_under_odds:-2700,spread:null,spread_open:null,spread_home:-110,spread_away:-110,ml_home:null,ml_away:null,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-14. EPA unavailable — DQ will be lower.'},
-  {home:'Jacksonville Jaguars',away:'Pittsburgh Steelers',home_off_epa:-0.048,away_off_epa:-0.008,home_def_epa:0.038,away_def_epa:-0.098,rest_home:7,rest_away:7,total:37.5,total_open:37.5,total_over_odds:-110,total_under_odds:-109,spread:-6.0,spread_open:-6.0,spread_home:-114,spread_away:-105,ml_home:-286,ml_away:234,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-14. EPA unavailable — DQ will be lower.'},
-  {home:'Los Angeles Chargers',away:'San Francisco 49ers',home_off_epa:0.048,away_off_epa:0.065,home_def_epa:-0.044,away_def_epa:-0.021,rest_home:7,rest_away:7,total:47.5,total_open:47.5,total_over_odds:-110,total_under_odds:-110,spread:12.5,spread_open:12.5,spread_home:-104,spread_away:-115,ml_home:630,ml_away:-940,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-14. EPA unavailable — DQ will be lower.'}
+  {home:'Los Angeles Chargers',away:'San Francisco 49ers',home_off_epa:0.048,away_off_epa:0.065,home_def_epa:-0.044,away_def_epa:-0.021,rest_home:7,rest_away:7,total:49.5,total_open:49.5,total_over_odds:-116,total_under_odds:-104,spread:11.5,spread_open:11.5,spread_home:-112,spread_away:-107,ml_home:502,ml_away:-700,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-15. EPA unavailable — DQ will be lower.'},
+  {home:'Philadelphia Eagles',away:'Seattle Seahawks',home_off_epa:0.12,away_off_epa:0.031,home_def_epa:-0.055,away_def_epa:0.022,rest_home:7,rest_away:7,total:39.5,total_open:39.5,total_over_odds:-106,total_under_odds:-113,spread:11.5,spread_open:11.5,spread_home:-111,spread_away:-108,ml_home:499,ml_away:-690,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-15. EPA unavailable — DQ will be lower.'}
 ];
 let NFL_CURRENT_SLATE = NFL_RAW_GAMES;
 
@@ -1503,25 +1494,52 @@ function projectNCAABGame(raw) {
 // NCAAF + NCAAB SLATES — Offseason
 // ════════════════════════════════════════════════════════════
 const NCAAF_RAW_GAMES = [
-  {home:'Tulsa Golden Hurricane',away:'Kennesaw State Owls',home_sp_plus:-10.8,away_sp_plus:-7.0,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:53.5,total_open:53.5,total_over_odds:-110,total_under_odds:-110,spread:-6.5,spread_open:-6.5,spread_home:-108,spread_away:-112,ml_home:-238,ml_away:195,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-14. SP+: home=-10.8 away=-7.0. Source: 2024 final SP+ ratings.'},
-  {home:'Buffalo Bulls',away:'North Texas Mean Green',home_sp_plus:1.3,away_sp_plus:24.8,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:57.5,total_open:57.5,total_over_odds:-110,total_under_odds:-110,spread:11.5,spread_open:11.5,spread_home:-110,spread_away:-110,ml_home:340,ml_away:-440,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-14. SP+: home=1.3 away=24.8. Source: 2024 final SP+ ratings.'},
-  {home:'Fresno State Bulldogs',away:'South Alabama Jaguars',home_sp_plus:-2.0,away_sp_plus:16.2,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:55.5,total_open:55.5,total_over_odds:-112,total_under_odds:-108,spread:-4.0,spread_open:-4.0,spread_home:-110,spread_away:-110,ml_home:-185,ml_away:154,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-14. SP+: home=-2.0 away=16.2. Source: 2024 final SP+ ratings.'},
-  {home:'Florida Atlantic Owls',away:'UConn Huskies',home_sp_plus:3.5,away_sp_plus:null,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:65.5,total_open:65.5,total_over_odds:-108,total_under_odds:-112,spread:2.5,spread_open:2.5,spread_home:-108,spread_away:-112,ml_home:120,ml_away:-142,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-14. SP+: home=3.5 away=None. Source: 2024 final SP+ ratings.'},
-  {home:'Alabama Crimson Tide',away:'Cincinnati Bearcats',home_sp_plus:16.2,away_sp_plus:null,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:54.5,total_open:54.5,total_over_odds:-110,total_under_odds:-110,spread:-14.0,spread_open:-14.0,spread_home:-108,spread_away:-112,ml_home:-550,ml_away:410,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-14. SP+: home=16.2 away=None. Source: 2024 final SP+ ratings.'}
+  {home:'Tulsa Golden Hurricane',away:'Kennesaw State Owls',home_sp_plus:-10.8,away_sp_plus:-7.0,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:53.5,total_open:53.5,total_over_odds:-110,total_under_odds:-110,spread:-4.0,spread_open:-4.0,spread_home:-110,spread_away:-110,ml_home:-198,ml_away:164,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-15. SP+: home=-10.8 away=-7.0. Source: 2024 final SP+ ratings.'},
+  {home:'North Texas Mean Green',away:'Buffalo Bulls',home_sp_plus:24.8,away_sp_plus:1.3,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:57.5,total_open:57.5,total_over_odds:-108,total_under_odds:-112,spread:-12.5,spread_open:-12.5,spread_home:-112,spread_away:-108,ml_home:-440,ml_away:340,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-15. SP+: home=24.8 away=1.3. Source: 2024 final SP+ ratings.'},
+  {home:'South Alabama Jaguars',away:'Fresno State Bulldogs',home_sp_plus:16.2,away_sp_plus:-2.0,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:55.5,total_open:55.5,total_over_odds:-112,total_under_odds:-108,spread:4.5,spread_open:4.5,spread_home:-110,spread_away:-110,ml_home:160,ml_away:-192,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-15. SP+: home=16.2 away=-2.0. Source: 2024 final SP+ ratings.'},
+  {home:'Florida Atlantic Owls',away:'UConn Huskies',home_sp_plus:3.5,away_sp_plus:null,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:65.5,total_open:65.5,total_over_odds:-108,total_under_odds:-112,spread:2.5,spread_open:2.5,spread_home:-112,spread_away:-108,ml_home:110,ml_away:-130,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-15. SP+: home=3.5 away=None. Source: 2024 final SP+ ratings.'},
+  {home:'Alabama Crimson Tide',away:'Cincinnati Bearcats',home_sp_plus:16.2,away_sp_plus:null,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:54.5,total_open:54.5,total_over_odds:-110,total_under_odds:-110,spread:-14.0,spread_open:-14.0,spread_home:-110,spread_away:-110,ml_home:-550,ml_away:410,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-15. SP+: home=16.2 away=None. Source: 2024 final SP+ ratings.'},
+  {home:'BYU Cougars',away:'Indiana Hoosiers',home_sp_plus:null,away_sp_plus:18.6,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:44.5,total_open:44.5,total_over_odds:-105,total_under_odds:-115,spread:-1.5,spread_open:-1.5,spread_home:102,spread_away:-122,ml_home:-112,ml_away:-108,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-15. SP+: home=None away=18.6. Source: 2024 final SP+ ratings.'},
+  {home:'Tennessee Volunteers',away:'Iowa Hawkeyes',home_sp_plus:15.9,away_sp_plus:10.1,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:36.5,total_open:36.5,total_over_odds:-120,total_under_odds:100,spread:-4.5,spread_open:-4.5,spread_home:-110,spread_away:-110,ml_home:-225,ml_away:185,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-15. SP+: home=15.9 away=10.1. Source: 2024 final SP+ ratings.'},
+  {home:'Texas Longhorns',away:'Boise State Broncos',home_sp_plus:24.8,away_sp_plus:19.8,home_off_epa:null,away_off_epa:null,home_def_epa:null,away_def_epa:null,rest_home:7,rest_away:7,total:51.5,total_open:51.5,total_over_odds:-108,total_under_odds:-112,spread:-18.5,spread_open:-18.5,spread_home:-112,spread_away:-108,ml_home:-1200,ml_away:750,outdoor:true,wind:null,temp:null,note:'Auto-fetched 2026-12-15. SP+: home=24.8 away=19.8. Source: 2024 final SP+ ratings.'}
 ];
 let NCAAF_CURRENT_SLATE = NCAAF_RAW_GAMES;
 const NCAAB_RAW_GAMES = [
-  {home:'Sacred Heart Pioneers',away:'Queens University Royals',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:166.5,total_open:166.5,total_over_odds:-116,total_under_odds:-105,spread:5.5,spread_open:5.5,spread_home:-106,spread_away:-115,ml_home:184,ml_away:-225,note:'Auto-fetched 2026-12-14. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
-  {home:'Cincinnati Bearcats',away:'Stetson Hatters',home_offrtg:112.8,away_offrtg:103.0,home_defrtg:92.4,away_defrtg:103.0,home_pace:66.6,away_pace:68.0,rest_home:1,rest_away:1,total:147.5,total_open:147.5,total_over_odds:-116,total_under_odds:-105,spread:-30.5,spread_open:-30.5,spread_home:-105,spread_away:-115,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-14. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
-  {home:'Howard Bison',away:'Towson Tigers',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:137.5,total_open:137.5,total_over_odds:-110,total_under_odds:-110,spread:1.5,spread_open:1.5,spread_home:-125,spread_away:103,ml_home:-105,ml_away:-115,note:'Auto-fetched 2026-12-14. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
-  {home:'Tenn-Martin Skyhawks',away:'Northwestern St Demons',home_offrtg:103.0,away_offrtg:107.2,home_defrtg:103.0,away_defrtg:94.4,home_pace:68.0,away_pace:67.8,rest_home:1,rest_away:1,total:129.5,total_open:129.5,total_over_odds:-113,total_under_odds:-107,spread:-9.5,spread_open:-9.5,spread_home:-105,spread_away:-115,ml_home:-451,ml_away:352,note:'Auto-fetched 2026-12-14. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
-  {home:'Belmont Bruins',away:'Charleston Cougars',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:154.5,total_open:154.5,total_over_odds:-110,total_under_odds:-110,spread:1.5,spread_open:1.5,spread_home:-130,spread_away:107,ml_home:-110,ml_away:-110,note:'Auto-fetched 2026-12-14. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
-  {home:'Wyoming Cowboys',away:'Winthrop Eagles',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:160.5,total_open:160.5,total_over_odds:-112,total_under_odds:-108,spread:-21.5,spread_open:-21.5,spread_home:-115,spread_away:-106,ml_home:-3300,ml_away:1700,note:'Auto-fetched 2026-12-14. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
-  {home:'UC Davis Aggies',away:'Cal Baptist Lancers',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:142.5,total_open:142.5,total_over_odds:-110,total_under_odds:-110,spread:-3.5,spread_open:-3.5,spread_home:-103,spread_away:-117,ml_home:-155,ml_away:128,note:'Auto-fetched 2026-12-14. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
-  {home:'Utah Tech Trailblazers',away:'Denver Pioneers',home_offrtg:107.4,away_offrtg:103.0,home_defrtg:95.8,away_defrtg:103.0,home_pace:67.2,away_pace:68.0,rest_home:1,rest_away:1,total:146.5,total_open:146.5,total_over_odds:-114,total_under_odds:-106,spread:-1.5,spread_open:-1.5,spread_home:-120,spread_away:-101,ml_home:-148,ml_away:122,note:'Auto-fetched 2026-12-14. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
-  {home:'Santa Clara Broncos',away:'McNeese Cowboys',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:153.5,total_open:153.5,total_over_odds:-110,total_under_odds:-110,spread:-4.5,spread_open:-4.5,spread_home:-110,spread_away:-110,ml_home:-200,ml_away:164,note:'Auto-fetched 2026-12-14. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
-  {home:'Oregon St Beavers',away:'Arizona St Sun Devils',home_offrtg:116.2,away_offrtg:119.2,home_defrtg:93.0,away_defrtg:93.8,home_pace:68.6,away_pace:69.4,rest_home:1,rest_away:1,total:154.5,total_open:154.5,total_over_odds:-105,total_under_odds:-115,spread:-1.5,spread_open:-1.5,spread_home:-106,spread_away:-114,ml_home:-125,ml_away:104,note:'Auto-fetched 2026-12-14. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
-  {home:'Stanford Cardinal',away:'N Colorado Bears',home_offrtg:106.4,away_offrtg:106.2,home_defrtg:96.2,away_defrtg:95.6,home_pace:68.8,away_pace:68.6,rest_home:1,rest_away:1,total:140.5,total_open:140.5,total_over_odds:-108,total_under_odds:-111,spread:-22.5,spread_open:-22.5,spread_home:-108,spread_away:-112,ml_home:-5200,ml_away:2200,note:'Auto-fetched 2026-12-14. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'}
+  {home:'Monmouth Hawks',away:'Siena Saints',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:167.5,total_open:167.5,total_over_odds:-109,total_under_odds:-111,spread:6.5,spread_open:6.5,spread_home:-115,spread_away:-105,ml_home:215,ml_away:-264,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Morehead St Eagles',away:'North Alabama Lions',home_offrtg:103.0,away_offrtg:120.1,home_defrtg:103.0,away_defrtg:91.2,home_pace:68.0,away_pace:69.8,rest_home:1,rest_away:1,total:151.5,total_open:151.5,total_over_odds:-110,total_under_odds:-110,spread:1.5,spread_open:1.5,spread_home:-118,spread_away:-102,ml_home:101,ml_away:-122,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Ohio State Buckeyes',away:'Stony Brook Seawolves',home_offrtg:111.6,away_offrtg:103.0,home_defrtg:93.4,away_defrtg:103.0,home_pace:68.2,away_pace:68.0,rest_home:1,rest_away:1,total:143.5,total_open:143.5,total_over_odds:-112,total_under_odds:-108,spread:-19.5,spread_open:-19.5,spread_home:-112,spread_away:-108,ml_home:-3300,ml_away:1700,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Duke Blue Devils',away:'Campbell Fighting Camels',home_offrtg:123.4,away_offrtg:103.0,home_defrtg:88.2,away_defrtg:103.0,home_pace:70.1,away_pace:68.0,rest_home:1,rest_away:1,total:150.5,total_open:150.5,total_over_odds:-107,total_under_odds:-113,spread:-32.5,spread_open:-32.5,spread_home:-112,spread_away:-108,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'VCU Rams',away:'Central Connecticut St Blue Devils',home_offrtg:110.4,away_offrtg:113.8,home_defrtg:91.8,away_defrtg:94.6,home_pace:66.2,away_pace:67.6,rest_home:1,rest_away:1,total:138.5,total_open:138.5,total_over_odds:-115,total_under_odds:-105,spread:-28.5,spread_open:-28.5,spread_home:-108,spread_away:-112,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Charlotte 49ers',away:'Iona Gaels',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:134.5,total_open:134.5,total_over_odds:-106,total_under_odds:-114,spread:-13.5,spread_open:-13.5,spread_home:-105,spread_away:-115,ml_home:-1060,ml_away:730,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Dayton Flyers',away:'UT Rio Grande Valley Vaqueros',home_offrtg:112.0,away_offrtg:103.0,home_defrtg:94.8,away_defrtg:103.0,home_pace:67.4,away_pace:68.0,rest_home:1,rest_away:1,total:140.5,total_open:140.5,total_over_odds:-108,total_under_odds:-112,spread:-12.5,spread_open:-12.5,spread_home:-114,spread_away:-106,ml_home:-790,ml_away:576,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Duquesne Dukes',away:'Delaware Blue Hens',home_offrtg:123.4,away_offrtg:103.0,home_defrtg:88.2,away_defrtg:103.0,home_pace:70.1,away_pace:68.0,rest_home:1,rest_away:1,total:135.5,total_open:135.5,total_over_odds:-108,total_under_odds:-112,spread:-8.5,spread_open:-8.5,spread_home:-105,spread_away:-115,ml_home:-357,ml_away:284,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'UConn Huskies',away:'Delaware St Hornets',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:139.5,total_open:139.5,total_over_odds:-112,total_under_odds:-108,spread:-43.5,spread_open:-43.5,spread_home:-105,spread_away:-116,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Pittsburgh Panthers',away:'Drexel Dragons',home_offrtg:114.4,away_offrtg:103.0,home_defrtg:92.2,away_defrtg:103.0,home_pace:67.6,away_pace:68.0,rest_home:1,rest_away:1,total:136.5,total_open:136.5,total_over_odds:-107,total_under_odds:-113,spread:-20.5,spread_open:-20.5,spread_home:-107,spread_away:-112,ml_home:-3800,ml_away:1860,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'East Tennessee St Buccaneers',away:'Northern Kentucky Norse',home_offrtg:119.4,away_offrtg:117.4,home_defrtg:89.8,away_defrtg:91.6,home_pace:66.1,away_pace:67.6,rest_home:1,rest_away:1,total:144.5,total_open:144.5,total_over_odds:-113,total_under_odds:-107,spread:-6.5,spread_open:-6.5,spread_home:-115,spread_away:-106,ml_home:-313,ml_away:251,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'High Point Panthers',away:'North Carolina Central Eagles',home_offrtg:103.0,away_offrtg:116.0,home_defrtg:103.0,away_defrtg:94.2,home_pace:68.0,away_pace:70.2,rest_home:1,rest_away:1,total:146.5,total_open:146.5,total_over_odds:-106,total_under_odds:-114,spread:-31.5,spread_open:-31.5,spread_home:-109,spread_away:-110,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'UIC Flames',away:'Indiana St Sycamores',home_offrtg:103.0,away_offrtg:113.2,home_defrtg:103.0,away_defrtg:92.8,home_pace:68.0,away_pace:67.2,rest_home:1,rest_away:1,total:139.5,total_open:139.5,total_over_odds:-110,total_under_odds:-109,spread:-11.5,spread_open:-11.5,spread_home:-109,spread_away:-111,ml_home:-770,ml_away:564,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'NC State Wolfpack',away:'North Carolina Tar Heels',home_offrtg:103.0,away_offrtg:116.0,home_defrtg:103.0,away_defrtg:94.2,home_pace:68.0,away_pace:70.2,rest_home:1,rest_away:1,total:151.5,total_open:151.5,total_over_odds:-105,total_under_odds:-115,spread:-1.5,spread_open:-1.5,spread_home:-101,spread_away:-120,ml_home:-116,ml_away:-104,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Ole Miss Rebels',away:'Youngstown St Penguins',home_offrtg:105.6,away_offrtg:103.0,home_defrtg:97.4,away_defrtg:103.0,home_pace:69.6,away_pace:68.0,rest_home:1,rest_away:1,total:146.5,total_open:146.5,total_over_odds:-110,total_under_odds:-110,spread:-27.5,spread_open:-27.5,spread_home:-107,spread_away:-113,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Seton Hall Pirates',away:'UNC Greensboro Spartans',home_offrtg:109.2,away_offrtg:103.0,home_defrtg:94.2,away_defrtg:103.0,home_pace:68.8,away_pace:68.0,rest_home:1,rest_away:1,total:135.5,total_open:135.5,total_over_odds:-112,total_under_odds:-108,spread:-22.5,spread_open:-22.5,spread_home:-108,spread_away:-112,ml_home:-4500,ml_away:2000,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Central Arkansas Bears',away:'East Texas A&M Lions',home_offrtg:117.6,away_offrtg:113.4,home_defrtg:92.1,away_defrtg:91.4,home_pace:68.2,away_pace:66.8,rest_home:1,rest_away:1,total:143.5,total_open:143.5,total_over_odds:-109,total_under_odds:-111,spread:-12.5,spread_open:-12.5,spread_home:-105,spread_away:-116,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Texas Tech Red Raiders',away:'Incarnate Word Cardinals',home_offrtg:116.9,away_offrtg:103.0,home_defrtg:89.6,away_defrtg:103.0,home_pace:64.8,away_pace:68.0,rest_home:1,rest_away:1,total:138.5,total_open:138.5,total_over_odds:-110,total_under_odds:-110,spread:-34.5,spread_open:-34.5,spread_home:-109,spread_away:-111,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Mississippi St Bulldogs',away:'Miss Valley St Delta Devils',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:146.5,total_open:146.5,total_over_odds:-106,total_under_odds:-114,spread:-32.5,spread_open:-32.5,spread_home:-109,spread_away:-111,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Arkansas-Little Rock Trojans',away:'Milwaukee Panthers',home_offrtg:117.6,away_offrtg:103.0,home_defrtg:92.1,away_defrtg:103.0,home_pace:68.2,away_pace:68.0,rest_home:1,rest_away:1,total:150.5,total_open:150.5,total_over_odds:-114,total_under_odds:-106,spread:-3.5,spread_open:-3.5,spread_home:-117,spread_away:-103,ml_home:-185,ml_away:152,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Auburn Tigers',away:'Middle Tennessee Blue Raiders',home_offrtg:103.8,away_offrtg:119.4,home_defrtg:97.8,away_defrtg:89.8,home_pace:68.4,away_pace:66.1,rest_home:1,rest_away:1,total:143.5,total_open:143.5,total_over_odds:-116,total_under_odds:-105,spread:-22.5,spread_open:-22.5,spread_home:-111,spread_away:-108,ml_home:-5500,ml_away:2300,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Creighton Bluejays',away:'Mt. St. Mary\'s Mountaineers',home_offrtg:117.4,away_offrtg:103.0,home_defrtg:94.8,away_defrtg:103.0,home_pace:68.8,away_pace:68.0,rest_home:1,rest_away:1,total:151.5,total_open:151.5,total_over_odds:-106,total_under_odds:-114,spread:-32.5,spread_open:-32.5,spread_home:-109,spread_away:-111,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Evansville Purple Aces',away:'Drake Bulldogs',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:143.5,total_open:143.5,total_over_odds:-111,total_under_odds:-109,spread:3.5,spread_open:3.5,spread_home:-114,spread_away:-106,ml_home:139,ml_away:-168,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Saint Louis Billikens',away:'Florida A&M Rattlers',home_offrtg:103.0,away_offrtg:121.2,home_defrtg:103.0,away_defrtg:90.1,home_pace:68.0,away_pace:67.8,rest_home:1,rest_away:1,total:159.5,total_open:159.5,total_over_odds:-105,total_under_odds:-115,spread:-40.5,spread_open:-40.5,spread_home:-115,spread_away:-105,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Tulsa Golden Hurricane',away:'Jackson St Tigers',home_offrtg:99.8,away_offrtg:103.0,home_defrtg:100.2,away_defrtg:103.0,home_pace:69.6,away_pace:68.0,rest_home:1,rest_away:1,total:146.5,total_open:146.5,total_over_odds:-109,total_under_odds:-111,spread:-24.5,spread_open:-24.5,spread_home:-108,spread_away:-112,ml_home:-7000,ml_away:2600,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Maryland Terrapins',away:'Morgan St Bears',home_offrtg:116.8,away_offrtg:103.0,home_defrtg:93.4,away_defrtg:103.0,home_pace:67.4,away_pace:68.0,rest_home:1,rest_away:1,total:150.5,total_open:150.5,total_over_odds:-115,total_under_odds:-105,spread:-31.5,spread_open:-31.5,spread_home:-112,spread_away:-108,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'St. Thomas (MN) Tommies',away:'UC San Diego Tritons',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:156.5,total_open:156.5,total_over_odds:-111,total_under_odds:-108,spread:-5.5,spread_open:-5.5,spread_home:-109,spread_away:-111,ml_home:-250,ml_away:203,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'New Mexico St Aggies',away:'Pacific Tigers',home_offrtg:115.8,away_offrtg:103.0,home_defrtg:94.4,away_defrtg:103.0,home_pace:68.2,away_pace:68.0,rest_home:1,rest_away:1,total:135.5,total_open:135.5,total_over_odds:-111,total_under_odds:-109,spread:-1.5,spread_open:-1.5,spread_home:102,spread_away:-123,ml_home:-119,ml_away:-101,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Omaha Mavericks',away:'Sam Houston St Bearkats',home_offrtg:103.0,away_offrtg:118.6,home_defrtg:103.0,away_defrtg:88.4,home_pace:68.0,away_pace:65.2,rest_home:1,rest_away:1,total:151.5,total_open:151.5,total_over_odds:-110,total_under_odds:-110,spread:5.5,spread_open:5.5,spread_home:-110,spread_away:-110,ml_home:178,ml_away:-217,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'BYU Cougars',away:'Weber State Wildcats',home_offrtg:114.2,away_offrtg:103.0,home_defrtg:93.2,away_defrtg:103.0,home_pace:67.0,away_pace:68.0,rest_home:1,rest_away:1,total:170.5,total_open:170.5,total_over_odds:-114,total_under_odds:-106,spread:-33.5,spread_open:-33.5,spread_home:-115,spread_away:-105,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Colorado Buffaloes',away:'Cal Poly Mustangs',home_offrtg:106.2,away_offrtg:103.0,home_defrtg:95.6,away_defrtg:103.0,home_pace:68.6,away_pace:68.0,rest_home:1,rest_away:1,total:156.5,total_open:156.5,total_over_odds:-113,total_under_odds:-107,spread:-16.5,spread_open:-16.5,spread_home:-114,spread_away:-106,ml_home:-1900,ml_away:1160,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'South Carolina Gamecocks',away:'Clemson Tigers',home_offrtg:102.0,away_offrtg:113.6,home_defrtg:97.8,away_defrtg:91.6,home_pace:68.0,away_pace:66.4,rest_home:1,rest_away:1,total:134.5,total_open:134.5,total_over_odds:-116,total_under_odds:-104,spread:-3.5,spread_open:-3.5,spread_home:-105,spread_away:-115,ml_home:-162,ml_away:134,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Wake Forest Demon Deacons',away:'Gardner-Webb Bulldogs',home_offrtg:106.8,away_offrtg:103.0,home_defrtg:95.4,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:149.5,total_open:149.5,total_over_odds:-106,total_under_odds:-114,spread:-28.5,spread_open:-28.5,spread_home:-110,spread_away:-110,ml_home:null,ml_away:null,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'New Mexico Lobos',away:'Mercer Bears',home_offrtg:115.8,away_offrtg:103.0,home_defrtg:94.4,away_defrtg:103.0,home_pace:68.2,away_pace:68.0,rest_home:1,rest_away:1,total:162.5,total_open:162.5,total_over_odds:-112,total_under_odds:-108,spread:-21.5,spread_open:-21.5,spread_home:-111,spread_away:-108,ml_home:-4400,ml_away:2000,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'},
+  {home:'Seattle Redhawks',away:'Austin Peay Governors',home_offrtg:103.0,away_offrtg:103.0,home_defrtg:103.0,away_defrtg:103.0,home_pace:68.0,away_pace:68.0,rest_home:1,rest_away:1,total:145.5,total_open:145.5,total_over_odds:-115,total_under_odds:-105,spread:-14.5,spread_open:-14.5,spread_home:-102,spread_away:-119,ml_home:-1120,ml_away:770,note:'Auto-fetched 2026-12-15. ORtg/DRtg from 2024-25 KenPom final. Odds: The Odds API.'}
 ];
 let NCAAB_CURRENT_SLATE = NCAAB_RAW_GAMES;
 
@@ -2071,7 +2089,7 @@ document.getElementById('coverage-threshold').textContent=`${Math.round(HISTORY_
 // ════════════════════════════════════════════════════════════
 // AUTO-FETCH — MLB Stats API
 // ════════════════════════════════════════════════════════════
-const SLATE_DATE = '2026-12-14';
+const SLATE_DATE = '2026-12-15';
 let CURRENT_SLATE_DATE = SLATE_DATE;
 function localDate(){return new Date().toLocaleDateString('en-CA',{timeZone:'America/Chicago'});}
 function slateDate(){return CURRENT_SLATE_DATE;}
@@ -31634,6 +31652,195 @@ checkDateAndFetch();
 (function(){
   var scores={"Murray St Racers@Santa Clara Broncos": {"home": "Santa Clara Broncos", "away": "Murray St Racers", "home_score": 65.0, "away_score": 83.0, "total": 148.0}, "SE Louisiana Lions@Hawai'i Rainbow Warriors": {"home": "Hawai'i Rainbow Warriors", "away": "SE Louisiana Lions", "home_score": 81.0, "away_score": 55.0, "total": 136.0}, "Alcorn St Braves@Florida Gulf Coast Eagles": {"home": "Florida Gulf Coast Eagles", "away": "Alcorn St Braves", "home_score": 87.0, "away_score": 76.0, "total": 163.0}, "Western Carolina Catamounts@Virginia Cavaliers": {"home": "Virginia Cavaliers", "away": "Western Carolina Catamounts", "home_score": 92.0, "away_score": 54.0, "total": 146.0}, "Radford Highlanders@Virginia Tech Hokies": {"home": "Virginia Tech Hokies", "away": "Radford Highlanders", "home_score": 86.0, "away_score": 48.0, "total": 134.0}, "Navy Midshipmen@West Florida Argonauts": {"home": "West Florida Argonauts", "away": "Navy Midshipmen", "home_score": 73.0, "away_score": 76.0, "total": 149.0}, "East Carolina Pirates@Appalachian St Mountaineers": {"home": "Appalachian St Mountaineers", "away": "East Carolina Pirates", "home_score": 89.0, "away_score": 62.0, "total": 151.0}, "American Eagles@Maryland-Eastern Shore Hawks": {"home": "Maryland-Eastern Shore Hawks", "away": "American Eagles", "home_score": 42.0, "away_score": 75.0, "total": 117.0}, "Monmouth Hawks@Robert Morris Colonials": {"home": "Robert Morris Colonials", "away": "Monmouth Hawks", "home_score": 76.0, "away_score": 57.0, "total": 133.0}, "USC Trojans@Texas Tech Red Raiders": {"home": "Texas Tech Red Raiders", "away": "USC Trojans", "home_score": 63.0, "away_score": 69.0, "total": 132.0}, "Alabama A&M Bulldogs@Georgia Bulldogs": {"home": "Georgia Bulldogs", "away": "Alabama A&M Bulldogs", "home_score": 92.0, "away_score": 56.0, "total": 148.0}, "Coppin St Eagles@West Virginia Mountaineers": {"home": "West Virginia Mountaineers", "away": "Coppin St Eagles", "home_score": 89.0, "away_score": 47.0, "total": 136.0}, "Abilene Christian Wildcats@Utah Utes": {"home": "Utah Utes", "away": "Abilene Christian Wildcats", "home_score": 100.0, "away_score": 96.0, "total": 196.0}, "New Orleans Privateers@Grambling St Tigers": {"home": "Grambling St Tigers", "away": "New Orleans Privateers", "home_score": 81.0, "away_score": 80.0, "total": 161.0}, "LSU Tigers@Houston Cougars": {"home": "Houston Cougars", "away": "LSU Tigers", "home_score": 63.0, "away_score": 76.0, "total": 139.0}, "Northeastern Huskies@Vermont Catamounts": {"home": "Vermont Catamounts", "away": "Northeastern Huskies", "home_score": 69.0, "away_score": 76.0, "total": 145.0}, "Eastern Washington Eagles@Portland Pilots": {"home": "Portland Pilots", "away": "Eastern Washington Eagles", "home_score": 72.0, "away_score": 89.0, "total": 161.0}, "Alabama St Hornets@Auburn Tigers": {"home": "Auburn Tigers", "away": "Alabama St Hornets", "home_score": 88.0, "away_score": 44.0, "total": 132.0}, "Lipscomb Bisons@Eastern Kentucky Colonels": {"home": "Eastern Kentucky Colonels", "away": "Lipscomb Bisons", "home_score": 105.0, "away_score": 103.0, "total": 208.0}, "Drexel Dragons@NJIT Highlanders": {"home": "NJIT Highlanders", "away": "Drexel Dragons", "home_score": 50.0, "away_score": 62.0, "total": 112.0}, "North Texas Mean Green@Texas State Bobcats": {"home": "Texas State Bobcats", "away": "North Texas Mean Green", "home_score": 83.0, "away_score": 73.0, "total": 156.0}, "Central Connecticut St Blue Devils@Loyola (MD) Greyhounds": {"home": "Loyola (MD) Greyhounds", "away": "Central Connecticut St Blue Devils", "home_score": 69.0, "away_score": 53.0, "total": 122.0}, "Le Moyne Dolphins@Fairfield Stags": {"home": "Fairfield Stags", "away": "Le Moyne Dolphins", "home_score": 75.0, "away_score": 63.0, "total": 138.0}, "UT-Arlington Mavericks@Arkansas Razorbacks": {"home": "Arkansas Razorbacks", "away": "UT-Arlington Mavericks", "home_score": 101.0, "away_score": 71.0, "total": 172.0}, "Pepperdine Waves@Sacramento St Hornets": {"home": "Sacramento St Hornets", "away": "Pepperdine Waves", "home_score": 63.0, "away_score": 76.0, "total": 139.0}, "North Dakota St Bison@Illinois St Redbirds": {"home": "Illinois St Redbirds", "away": "North Dakota St Bison", "home_score": 94.0, "away_score": 73.0, "total": 167.0}, "North Carolina Central Eagles@Iowa State Cyclones": {"home": "Iowa State Cyclones", "away": "North Carolina Central Eagles", "home_score": 93.0, "away_score": 42.0, "total": 135.0}, "Western Illinois Leathernecks@Iowa Hawkeyes": {"home": "Iowa Hawkeyes", "away": "Western Illinois Leathernecks", "home_score": 76.0, "away_score": 49.0, "total": 125.0}, "McNeese Cowboys@Loyola Marymount Lions": {"home": "Loyola Marymount Lions", "away": "McNeese Cowboys", "home_score": 56.0, "away_score": 75.0, "total": 131.0}, "UCLA Bruins@Washington Huskies": {"home": "Washington Huskies", "away": "UCLA Bruins", "home_score": 78.0, "away_score": 91.0, "total": 169.0}};
   var yesterday='2026-12-13';
+  try{
+    var rows=JSON.parse(localStorage.getItem('edgeos-rl-v1-backtest')||'[]');
+    var changed=false;
+    rows.forEach(function(r){
+      if(r.result||r.date!==yesterday)return;
+      var sc=scores[r.away+'@'+r.home];
+      if(!sc)return;
+      var mg=sc.home_score-sc.away_score;
+      var pk=(r.pick||'');
+      if(pk.indexOf('+1.5')>=0||pk.indexOf('+7.5')>=0){
+        r.result=Math.abs(mg)<=Math.abs(parseFloat(pk.match(/[+-][0-9.]+/)||[1.5])||1.5)?'COVER':'MISS';
+      }else if(pk.indexOf('-1.5')>=0||pk.indexOf('-7.5')>=0){
+        r.result=mg>=2?'COVER':'MISS';
+      }else{
+        var sd=(r.pick_side||'').toUpperCase();
+        if(sd==='HOME')r.result=mg>=2?'COVER':'MISS';
+        else if(sd==='AWAY')r.result=mg<=-2?'COVER':'MISS';
+      }
+      if(r.result)changed=true;
+    });
+    if(changed)localStorage.setItem('edgeos-rl-v1-backtest',JSON.stringify(rows));
+  }catch(e){}
+})();
+</script>
+<script>
+(function(){
+  var scores={"Philadelphia 76ers@Orlando Magic": {"home": "Orlando Magic", "away": "Philadelphia 76ers", "home_score": 133.0, "away_score": 101.0, "total": 234.0, "date": "2026-12-14"}, "Brooklyn Nets@Detroit Pistons": {"home": "Detroit Pistons", "away": "Brooklyn Nets", "home_score": 106.0, "away_score": 108.0, "total": 214.0, "date": "2026-12-14"}, "Toronto Raptors@Charlotte Hornets": {"home": "Charlotte Hornets", "away": "Toronto Raptors", "home_score": 110.0, "away_score": 99.0, "total": 209.0, "date": "2026-12-14"}, "Washington Wizards@Boston Celtics": {"home": "Boston Celtics", "away": "Washington Wizards", "home_score": 134.0, "away_score": 103.0, "total": 237.0, "date": "2026-12-14"}, "Miami Heat@Chicago Bulls": {"home": "Chicago Bulls", "away": "Miami Heat", "home_score": 120.0, "away_score": 125.0, "total": 245.0, "date": "2026-12-14"}, "Milwaukee Bucks@Dallas Mavericks": {"home": "Dallas Mavericks", "away": "Milwaukee Bucks", "home_score": 119.0, "away_score": 104.0, "total": 223.0, "date": "2026-12-14"}, "Golden State Warriors@Memphis Grizzlies": {"home": "Memphis Grizzlies", "away": "Golden State Warriors", "home_score": 135.0, "away_score": 129.0, "total": 264.0, "date": "2026-12-14"}, "New York Knicks@Houston Rockets": {"home": "Houston Rockets", "away": "New York Knicks", "home_score": 107.0, "away_score": 113.0, "total": 220.0, "date": "2026-12-14"}, "Atlanta Hawks@Phoenix Suns": {"home": "Phoenix Suns", "away": "Atlanta Hawks", "home_score": 124.0, "away_score": 106.0, "total": 230.0, "date": "2026-12-14"}, "Minnesota Timberwolves@Utah Jazz": {"home": "Utah Jazz", "away": "Minnesota Timberwolves", "home_score": 115.0, "away_score": 119.0, "total": 234.0, "date": "2026-12-14"}, "New Orleans Pelicans@Los Angeles Lakers": {"home": "Los Angeles Lakers", "away": "New Orleans Pelicans", "home_score": 111.0, "away_score": 103.0, "total": 214.0, "date": "2026-12-14"}};
+  var yesterday='2026-12-14';
+  function grade(key,type){
+    try{
+      var rows=JSON.parse(localStorage.getItem(key)||'[]');
+      var changed=false;
+      rows.forEach(function(r){
+        if(r.result||r.date!==yesterday)return;
+        var sc=scores[r.away+'@'+r.home];
+        if(!sc)return;
+        if(type==='totals'){
+          var pick=(r.pick||'').toUpperCase();
+          var line=parseFloat(r.line||0);
+          var total=sc.total;
+          if(total===line)r.result='PUSH';
+          else if(pick==='OVER')r.result=total>line?'HIT':'MISS';
+          else if(pick==='UNDER')r.result=total<line?'HIT':'MISS';
+          r.actual=total;
+        }else{
+          var side=(r.pick_side||'').toUpperCase();
+          var hs=sc.home_score,as=sc.away_score;
+          if(side==='HOME')r.result=hs>as?'WIN':'LOSS';
+          else if(side==='AWAY')r.result=as>hs?'WIN':'LOSS';
+        }
+        if(r.result)changed=true;
+      });
+      if(changed)localStorage.setItem(key,JSON.stringify(rows));
+    }catch(e){}
+  }
+  grade('edgeos-v10-today', 'totals');
+  grade('edgeos-ml-v1-backtest', 'ml');
+})();
+</script>
+<script>
+(function(){
+  var scores={"Philadelphia 76ers@Orlando Magic": {"home": "Orlando Magic", "away": "Philadelphia 76ers", "home_score": 133.0, "away_score": 101.0, "total": 234.0, "date": "2026-12-14"}, "Brooklyn Nets@Detroit Pistons": {"home": "Detroit Pistons", "away": "Brooklyn Nets", "home_score": 106.0, "away_score": 108.0, "total": 214.0, "date": "2026-12-14"}, "Toronto Raptors@Charlotte Hornets": {"home": "Charlotte Hornets", "away": "Toronto Raptors", "home_score": 110.0, "away_score": 99.0, "total": 209.0, "date": "2026-12-14"}, "Washington Wizards@Boston Celtics": {"home": "Boston Celtics", "away": "Washington Wizards", "home_score": 134.0, "away_score": 103.0, "total": 237.0, "date": "2026-12-14"}, "Miami Heat@Chicago Bulls": {"home": "Chicago Bulls", "away": "Miami Heat", "home_score": 120.0, "away_score": 125.0, "total": 245.0, "date": "2026-12-14"}, "Milwaukee Bucks@Dallas Mavericks": {"home": "Dallas Mavericks", "away": "Milwaukee Bucks", "home_score": 119.0, "away_score": 104.0, "total": 223.0, "date": "2026-12-14"}, "Golden State Warriors@Memphis Grizzlies": {"home": "Memphis Grizzlies", "away": "Golden State Warriors", "home_score": 135.0, "away_score": 129.0, "total": 264.0, "date": "2026-12-14"}, "New York Knicks@Houston Rockets": {"home": "Houston Rockets", "away": "New York Knicks", "home_score": 107.0, "away_score": 113.0, "total": 220.0, "date": "2026-12-14"}, "Atlanta Hawks@Phoenix Suns": {"home": "Phoenix Suns", "away": "Atlanta Hawks", "home_score": 124.0, "away_score": 106.0, "total": 230.0, "date": "2026-12-14"}, "Minnesota Timberwolves@Utah Jazz": {"home": "Utah Jazz", "away": "Minnesota Timberwolves", "home_score": 115.0, "away_score": 119.0, "total": 234.0, "date": "2026-12-14"}, "New Orleans Pelicans@Los Angeles Lakers": {"home": "Los Angeles Lakers", "away": "New Orleans Pelicans", "home_score": 111.0, "away_score": 103.0, "total": 214.0, "date": "2026-12-14"}};
+  var yesterday='2026-12-14';
+  try{
+    var rows=JSON.parse(localStorage.getItem('edgeos-rl-v1-backtest')||'[]');
+    var changed=false;
+    rows.forEach(function(r){
+      if(r.result||r.date!==yesterday)return;
+      var sc=scores[r.away+'@'+r.home];
+      if(!sc)return;
+      var mg=sc.home_score-sc.away_score;
+      var pk=(r.pick||'');
+      if(pk.indexOf('+1.5')>=0||pk.indexOf('+7.5')>=0){
+        r.result=Math.abs(mg)<=Math.abs(parseFloat(pk.match(/[+-][0-9.]+/)||[1.5])||1.5)?'COVER':'MISS';
+      }else if(pk.indexOf('-1.5')>=0||pk.indexOf('-7.5')>=0){
+        r.result=mg>=2?'COVER':'MISS';
+      }else{
+        var sd=(r.pick_side||'').toUpperCase();
+        if(sd==='HOME')r.result=mg>=2?'COVER':'MISS';
+        else if(sd==='AWAY')r.result=mg<=-2?'COVER':'MISS';
+      }
+      if(r.result)changed=true;
+    });
+    if(changed)localStorage.setItem('edgeos-rl-v1-backtest',JSON.stringify(rows));
+  }catch(e){}
+})();
+</script>
+<script>
+(function(){
+  var scores={"Pittsburgh Steelers@Jacksonville Jaguars": {"home": "Jacksonville Jaguars", "away": "Pittsburgh Steelers", "home_score": 27.0, "away_score": 9.0, "total": 36.0}};
+  var yesterday='2026-12-14';
+  function grade(key,type){
+    try{
+      var rows=JSON.parse(localStorage.getItem(key)||'[]');
+      var changed=false;
+      rows.forEach(function(r){
+        if(r.result||r.date!==yesterday)return;
+        var sc=scores[r.away+'@'+r.home];
+        if(!sc)return;
+        if(type==='totals'){
+          var pick=(r.pick||'').toUpperCase();
+          var line=parseFloat(r.line||0);
+          var total=sc.total;
+          if(total===line)r.result='PUSH';
+          else if(pick==='OVER')r.result=total>line?'HIT':'MISS';
+          else if(pick==='UNDER')r.result=total<line?'HIT':'MISS';
+          r.actual=total;
+        }else{
+          var side=(r.pick_side||'').toUpperCase();
+          var hs=sc.home_score,as=sc.away_score;
+          if(side==='HOME')r.result=hs>as?'WIN':'LOSS';
+          else if(side==='AWAY')r.result=as>hs?'WIN':'LOSS';
+        }
+        if(r.result)changed=true;
+      });
+      if(changed)localStorage.setItem(key,JSON.stringify(rows));
+    }catch(e){}
+  }
+  grade('edgeos-v10-today', 'totals');
+  grade('edgeos-ml-v1-backtest', 'ml');
+})();
+</script>
+<script>
+(function(){
+  var scores={"Pittsburgh Steelers@Jacksonville Jaguars": {"home": "Jacksonville Jaguars", "away": "Pittsburgh Steelers", "home_score": 27.0, "away_score": 9.0, "total": 36.0}};
+  var yesterday='2026-12-14';
+  try{
+    var rows=JSON.parse(localStorage.getItem('edgeos-rl-v1-backtest')||'[]');
+    var changed=false;
+    rows.forEach(function(r){
+      if(r.result||r.date!==yesterday)return;
+      var sc=scores[r.away+'@'+r.home];
+      if(!sc)return;
+      var mg=sc.home_score-sc.away_score;
+      var pk=(r.pick||'');
+      if(pk.indexOf('+1.5')>=0||pk.indexOf('+7.5')>=0){
+        r.result=Math.abs(mg)<=Math.abs(parseFloat(pk.match(/[+-][0-9.]+/)||[1.5])||1.5)?'COVER':'MISS';
+      }else if(pk.indexOf('-1.5')>=0||pk.indexOf('-7.5')>=0){
+        r.result=mg>=2?'COVER':'MISS';
+      }else{
+        var sd=(r.pick_side||'').toUpperCase();
+        if(sd==='HOME')r.result=mg>=2?'COVER':'MISS';
+        else if(sd==='AWAY')r.result=mg<=-2?'COVER':'MISS';
+      }
+      if(r.result)changed=true;
+    });
+    if(changed)localStorage.setItem('edgeos-rl-v1-backtest',JSON.stringify(rows));
+  }catch(e){}
+})();
+</script>
+<script>
+(function(){
+  var scores={"Queens University Royals@Sacred Heart Pioneers": {"home": "Sacred Heart Pioneers", "away": "Queens University Royals", "home_score": 85.0, "away_score": 89.0, "total": 174.0}, "Towson Tigers@Howard Bison": {"home": "Howard Bison", "away": "Towson Tigers", "home_score": 49.0, "away_score": 78.0, "total": 127.0}, "Stetson Hatters@Cincinnati Bearcats": {"home": "Cincinnati Bearcats", "away": "Stetson Hatters", "home_score": 89.0, "away_score": 64.0, "total": 153.0}, "Northwestern St Demons@Tenn-Martin Skyhawks": {"home": "Tenn-Martin Skyhawks", "away": "Northwestern St Demons", "home_score": 65.0, "away_score": 72.0, "total": 137.0}, "Charleston Cougars@Belmont Bruins": {"home": "Belmont Bruins", "away": "Charleston Cougars", "home_score": 81.0, "away_score": 74.0, "total": 155.0}, "Winthrop Eagles@Wyoming Cowboys": {"home": "Wyoming Cowboys", "away": "Winthrop Eagles", "home_score": 88.0, "away_score": 79.0, "total": 167.0}, "Cal Baptist Lancers@UC Davis Aggies": {"home": "UC Davis Aggies", "away": "Cal Baptist Lancers", "home_score": 71.0, "away_score": 53.0, "total": 124.0}, "McNeese Cowboys@Santa Clara Broncos": {"home": "Santa Clara Broncos", "away": "McNeese Cowboys", "home_score": 84.0, "away_score": 86.0, "total": 170.0}, "Denver Pioneers@Utah Tech Trailblazers": {"home": "Utah Tech Trailblazers", "away": "Denver Pioneers", "home_score": 89.0, "away_score": 78.0, "total": 167.0}, "Arizona St Sun Devils@Oregon St Beavers": {"home": "Oregon St Beavers", "away": "Arizona St Sun Devils", "home_score": 83.0, "away_score": 81.0, "total": 164.0}, "N Colorado Bears@Stanford Cardinal": {"home": "Stanford Cardinal", "away": "N Colorado Bears", "home_score": 92.0, "away_score": 80.0, "total": 172.0}};
+  var yesterday='2026-12-14';
+  function grade(key,type){
+    try{
+      var rows=JSON.parse(localStorage.getItem(key)||'[]');
+      var changed=false;
+      rows.forEach(function(r){
+        if(r.result||r.date!==yesterday)return;
+        var sc=scores[r.away+'@'+r.home];
+        if(!sc)return;
+        if(type==='totals'){
+          var pick=(r.pick||'').toUpperCase();
+          var line=parseFloat(r.line||0);
+          var total=sc.total;
+          if(total===line)r.result='PUSH';
+          else if(pick==='OVER')r.result=total>line?'HIT':'MISS';
+          else if(pick==='UNDER')r.result=total<line?'HIT':'MISS';
+          r.actual=total;
+        }else{
+          var side=(r.pick_side||'').toUpperCase();
+          var hs=sc.home_score,as=sc.away_score;
+          if(side==='HOME')r.result=hs>as?'WIN':'LOSS';
+          else if(side==='AWAY')r.result=as>hs?'WIN':'LOSS';
+        }
+        if(r.result)changed=true;
+      });
+      if(changed)localStorage.setItem(key,JSON.stringify(rows));
+    }catch(e){}
+  }
+  grade('edgeos-v10-today', 'totals');
+  grade('edgeos-ml-v1-backtest', 'ml');
+})();
+</script>
+<script>
+(function(){
+  var scores={"Queens University Royals@Sacred Heart Pioneers": {"home": "Sacred Heart Pioneers", "away": "Queens University Royals", "home_score": 85.0, "away_score": 89.0, "total": 174.0}, "Towson Tigers@Howard Bison": {"home": "Howard Bison", "away": "Towson Tigers", "home_score": 49.0, "away_score": 78.0, "total": 127.0}, "Stetson Hatters@Cincinnati Bearcats": {"home": "Cincinnati Bearcats", "away": "Stetson Hatters", "home_score": 89.0, "away_score": 64.0, "total": 153.0}, "Northwestern St Demons@Tenn-Martin Skyhawks": {"home": "Tenn-Martin Skyhawks", "away": "Northwestern St Demons", "home_score": 65.0, "away_score": 72.0, "total": 137.0}, "Charleston Cougars@Belmont Bruins": {"home": "Belmont Bruins", "away": "Charleston Cougars", "home_score": 81.0, "away_score": 74.0, "total": 155.0}, "Winthrop Eagles@Wyoming Cowboys": {"home": "Wyoming Cowboys", "away": "Winthrop Eagles", "home_score": 88.0, "away_score": 79.0, "total": 167.0}, "Cal Baptist Lancers@UC Davis Aggies": {"home": "UC Davis Aggies", "away": "Cal Baptist Lancers", "home_score": 71.0, "away_score": 53.0, "total": 124.0}, "McNeese Cowboys@Santa Clara Broncos": {"home": "Santa Clara Broncos", "away": "McNeese Cowboys", "home_score": 84.0, "away_score": 86.0, "total": 170.0}, "Denver Pioneers@Utah Tech Trailblazers": {"home": "Utah Tech Trailblazers", "away": "Denver Pioneers", "home_score": 89.0, "away_score": 78.0, "total": 167.0}, "Arizona St Sun Devils@Oregon St Beavers": {"home": "Oregon St Beavers", "away": "Arizona St Sun Devils", "home_score": 83.0, "away_score": 81.0, "total": 164.0}, "N Colorado Bears@Stanford Cardinal": {"home": "Stanford Cardinal", "away": "N Colorado Bears", "home_score": 92.0, "away_score": 80.0, "total": 172.0}};
+  var yesterday='2026-12-14';
   try{
     var rows=JSON.parse(localStorage.getItem('edgeos-rl-v1-backtest')||'[]');
     var changed=false;
